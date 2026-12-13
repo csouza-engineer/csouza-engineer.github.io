@@ -1,0 +1,35 @@
+.hero{background:linear-gradient(90deg,#062738fa,#062738de 42%,#06273826 90%),url(../imagens/plantio-lapromaq.jpg) center 60%/cover}
+.hero h1{font-size:clamp(42px,5vw,74px)}
+.hero p:not(.label){max-width:min(52%,600px)}
+.back{color:#a3e2cc;font-weight:600}
+.hero .actions{gap:24px;font-weight:600}
+.hero .btn{background:white;color:var(--ink)}
+.original{display:inline-block;margin-top:20px}
+.syllabus{border-bottom:1px solid var(--line)}
+.syllabus ol{margin:0;padding-left:1.4em}
+.syllabus li+li{margin-top:12px}
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{color:#425865;overflow-wrap:anywhere}
+.reading li+li{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.reading cite{font-weight:600;color:var(--ink);font-style:normal}
+.reading li a{margin:4px 0 0}
+.reading summary:focus-visible,.syllabus summary:focus-visible{outline:3px solid #dd8d24;outline-offset:3px}
+#apostila .btn{display:inline-flex;color:white;margin:20px 0 24px}
+#aviso-apostila{margin:12px 0 16px}
+#apostila ol{margin:0;padding-left:1.6em}
+#apostila li+li{margin-top:6px}
+.resources{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:30px}
+.apps{grid-template-columns:repeat(3,1fr)}
+.resources a{display:flex;flex-direction:column;gap:16px;padding:26px;border:1px solid var(--line);border-radius:12px;background:white}
+.resources h3{color:var(--ink)}
+.resources p{font-weight:400}
+.resources span{margin-top:auto}
+.resources a:hover{border-color:var(--green);text-decoration:none}
+.resources a:hover span{text-decoration:underline}
+@media(max-width:850px){
+  .resources,.apps{grid-template-columns:1fr}
+  .hero{background-image:linear-gradient(#062738e5,#062738ba),url(../imagens/plantio-lapromaq.jpg)}
+  .hero p:not(.label){max-width:100%}
+  .hero .actions{gap:16px}
+  .hero h1{font-size:clamp(32px,9vw,54px)}
+}

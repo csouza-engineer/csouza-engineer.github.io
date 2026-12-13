@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://csouza-engineer.github.io/protecao-vegetal.html">
+  <title>Tecnologia de Aplicação · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD</title>
+  <meta name="description" content="Métodos e Tecnologias de Aplicação de Produtos de Proteção Vegetal no PGAGRO da UFGD. Exercício de uniformidade de distribuição, programa e leituras.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Cristiano Márcio Alves de Souza">
+  <meta property="og:title" content="Tecnologia de Aplicação · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta property="og:description" content="Métodos e Tecnologias de Aplicação de Produtos de Proteção Vegetal no PGAGRO da UFGD. Exercício de uniformidade de distribuição, programa e leituras.">
+  <meta property="og:url" content="https://csouza-engineer.github.io/protecao-vegetal.html">
+  <meta property="og:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tecnologia de Aplicação · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta name="twitter:description" content="Métodos e Tecnologias de Aplicação de Produtos de Proteção Vegetal no PGAGRO da UFGD. Exercício de uniformidade de distribuição, programa e leituras.">
+  <meta name="twitter:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta name="twitter:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <link rel="icon" href="assets/imagens/cs.svg">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <link rel="stylesheet" href="assets/css/ensino.css">
+  <link rel="stylesheet" href="assets/css/esa.css">
+  <link rel="stylesheet" href="assets/css/projetos.css">
+  <link rel="stylesheet" href="assets/css/protecao-vegetal.css">
+  <script defer src="assets/js/protecao-vegetal.js"></script>
+  <script defer src="assets/js/inicio.js"></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#principal">Ir ao conteúdo</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/imagens/cs.svg" width="46" height="46" alt="">Cristiano Souza</a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="ensino.html" aria-current="true">Ensino</a>
+      <a href="orientacoes.html">Orientações</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="softwares.html">Softwares</a>
+      <a href="extensao.html">Extensão</a>
+      <a class="contact" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+  <section class="hero">
+    <div class="wrap block machine">
+      <div>
+        <a class="back" href="ensino.html#pos">← Ensino · Pós-graduação</a>
+        <h1>Métodos e Tecnologias de Aplicação de Produtos de Proteção Vegetal</h1>
+        <p>Dois ensaios podem ter o mesmo volume médio e distribuições muito diferentes. Compare a quantidade de água em nove coletores e observe o que a média deixa de mostrar.</p>
+        <div class="actions"><a class="btn" href="#atividade">Explorar o ensaio ↓</a><a href="#programa">Programa</a><a href="#bibliografia">Bibliografia</a></div>
+      </div>
+      <figure>
+        <figcaption>Uniformidade de distribuição</figcaption>
+        <noscript>Ative o JavaScript para comparar os volumes simulados.</noscript>
+        <div class="controls" hidden>
+          <p class="note">Água coletada em mL · dados simulados</p>
+          <svg viewBox="0 0 450 244" role="img" aria-labelledby="chart-title chart-data">
+            <title id="chart-title">Volumes nos coletores de 1 a 9</title>
+            <desc id="chart-data"></desc>
+            <g id="bars"></g>
+            <path d="M4 116H446" stroke="#ffcd7c" stroke-width="2" stroke-dasharray="6 4"/>
+            <g id="values"></g>
+          </svg>
+          <p class="note">A linha tracejada indica a média de 100 mL.</p>
+          <label for="spread">Desvio máximo da média <output id="spread-value" for="spread"></output></label>
+          <input type="range" id="spread" min="0" max="80" step="4" value="40">
+          <div class="stats" aria-live="polite">
+            <div>Volume total <output id="total"></output></div>
+            <div>Desvio padrão amostral <output id="sd"></output></div>
+            <div>Coeficiente de variação <output id="cv"></output></div>
+          </div>
+          <button id="invert" type="button">Inverter a ordem dos coletores</button>
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap block course-grid syllabus" id="programa">
+    <div>
+      <p class="label">Agronomia · PGAGRO</p>
+      <h2>Objetivo</h2>
+      <p class="level">Mestrado e doutorado · Primeiro semestre · 60 h<br>Código 0100000561</p>
+      <p>Avaliar técnicas e equipamentos de aplicação de produtos fitossanitários considerando a eficiência da operação mecanizada, os custos e os impactos ambientais.</p>
+    </div>
+    <div>
+      <details open>
+        <summary>Ementa</summary>
+        <p>Evolução da tecnologia de aplicação, formulações e fundamentos da distribuição de sólidos e líquidos. Cobertura das superfícies, pulverizadores convencionais e não convencionais, aviação agrícola, calibração e deriva.</p>
+      </details>
+      <details>
+        <summary>Conteúdo programático</summary>
+        <ol>
+          <li>Importância da tecnologia de aplicação.</li>
+          <li>Qualidade da água, adjuvantes e formulações.</li>
+          <li>Métodos de produção de gotas.</li>
+          <li>Caracterização do espectro de gotas.</li>
+          <li>Métodos de avaliação de deposição e deriva.</li>
+          <li>Uniformidade de distribuição.</li>
+          <li>Pulverizadores hidráulicos, pneumáticos e hidropneumáticos.</li>
+          <li>Pulverização por avião agrícola.</li>
+          <li>Desempenho, regulagem, calibração e manutenção dos pulverizadores.</li>
+          <li>Uso de produtos fitossanitários, legislação e segurança.</li>
+          <li>Avanços tecnológicos na pulverização agrícola.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Atividades da disciplina</summary>
+        <p>As aulas combinam discussão de textos técnicos, pesquisa bibliográfica, práticas de laboratório e de campo e visitas técnicas. Os estudantes apresentam seminários e desenvolvem trabalhos de pesquisa.</p>
+      </details>
+    </div>
+  </section>
+  <section class="books" id="atividade">
+    <div class="wrap block course-grid">
+      <div>
+        <p class="label">Exercício de análise de dados</p>
+        <h2>O que o gráfico revela?</h2>
+        <p>Os nove coletores têm a mesma área. O exemplo distribui 900 mL de água entre eles. As diferenças entre os volumes representam padrões hipotéticos de coleta.</p>
+        <a class="original" href="#inicio">Voltar ao gráfico ↑</a>
+      </div>
+      <div>
+        <details open>
+          <summary>01 · Compare dois ensaios</summary>
+          <p>Altere o desvio máximo de 0 para 40 mL. Compare a média e o coeficiente de variação (CV). Qual das duas medidas distingue os ensaios?</p>
+        </details>
+        <details>
+          <summary>02 · Confira o cálculo</summary>
+          <p>Subtraia a média de cada volume. Some os quadrados das diferenças, divida por oito e extraia a raiz quadrada. Esse é o desvio padrão amostral. Divida o resultado pela média e multiplique por 100 para obter o CV em porcentagem.</p>
+        </details>
+        <details>
+          <summary>03 · Investigue a posição</summary>
+          <p>Com o desvio máximo em 40 mL, identifique o coletor com maior volume. Inverta a ordem e repita a observação. Por que o CV permanece igual mesmo quando o pico muda de lugar?</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block course-grid reading" id="bibliografia">
+    <div>
+      <p class="label">Leituras da disciplina</p>
+      <h2>Bibliografia</h2>
+    </div>
+    <div>
+      <details open>
+        <summary>Bibliografia básica</summary>
+        <ul>
+          <li><cite>Tecnologia de aplicação para culturas anuais</cite><br>U. R. Antuniassi e W. Boller. Aldeia Norte, 2019.</li>
+          <li><cite>Máquinas agrícolas</cite><br>L. A. Balastreire. Edição do autor, 2007 · 631.3 B171m</li>
+          <li><cite>Tecnologia de aplicação de defensivos agrícolas III</cite><br>M. A. Marcao et al. COODETEC e Bayer, 2005 · 632.95 T255</li>
+          <li><cite>Pesticide Application Methods</cite><br>G. A. Matthews, R. Bateman e P. Miller. Blackwell, 2014.</li>
+          <li><cite>Application Technology for Crop Protection</cite><br>G. A. Matthews e E. C. Hislop. CAB International, 1993.</li>
+          <li><cite>Manual de aplicação de produtos fitossanitários</cite><br>J. V. Minguela e J. P. A. R. Cunha. Aprenda Fácil, 2010 · 632.95042 V393m</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Bibliografia complementar</summary>
+        <ul>
+          <li><cite>Pulverizadoras</cite><br>G. Botta e C. Dagostino. Agro Medios, 2001.</li>
+          <li><cite>Atomization and Sprays</cite><br>A. H. Lefebvre. Hemisphere Publishing Corporation, 1989.</li>
+          <li><cite>Maquinaria agrícola</cite><br>L. Márquez. B &amp; H Editores, 2004.</li>
+          <li><cite>Aplicación sostenible de productos fitosanitarios</cite><br>S. P. Marti. Eumedia, 2013.</li>
+          <li><cite>Cotton Insect Pests and Their Management</cite><br>G. A. Matthews. Longman Scientific &amp; Technical, 1989 · 633.51 M438c</li>
+          <li><cite>Técnicas de aplicação de defensivos agrícolas</cite><br>T. Matuo. Funep, 1990.</li>
+          <li><cite>Aviation in Crop Protection, Pollution and Insect Control</cite><br>H. R. Quantick. Collins, 1985.</li>
+          <li><cite>Engineering Principles of Agricultural Machines</cite><br>A. K. Srivastava, C. E. Goering e R. P. Rohrbach. ASAE, 1993.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Periódicos indicados no plano</summary>
+        <ul>
+          <li>Crop Protection</li>
+          <li>Pest Management Science</li>
+          <li>Transactions of the ASABE</li>
+          <li>Engenharia Agrícola</li>
+          <li>Revista Brasileira de Engenharia Agrícola e Ambiental</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><div>© 2005–2026 Cristiano Márcio Alves de Souza<br>Dourados, Mato Grosso do Sul</div>
+  <a href="index.html">Início</a><a href="contato.html">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
+</div></footer>
+</body>
+</html>

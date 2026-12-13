@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://csouza-engineer.github.io/mecanizacao-solos.html">
+  <title>Mecanização e Solos · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD</title>
+  <meta name="description" content="Relação Mecanização e Solos em Sistemas Agrícolas no PGAGRO da UFGD. Simule a pressão média de contato entre pneu e solo e consulte as leituras da disciplina.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Cristiano Márcio Alves de Souza">
+  <meta property="og:title" content="Mecanização e Solos · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta property="og:description" content="Relação Mecanização e Solos em Sistemas Agrícolas no PGAGRO da UFGD. Simule a pressão média de contato entre pneu e solo e consulte as leituras da disciplina.">
+  <meta property="og:url" content="https://csouza-engineer.github.io/mecanizacao-solos.html">
+  <meta property="og:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mecanização e Solos · PGAGRO | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta name="twitter:description" content="Relação Mecanização e Solos em Sistemas Agrícolas no PGAGRO da UFGD. Simule a pressão média de contato entre pneu e solo e consulte as leituras da disciplina.">
+  <meta name="twitter:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta name="twitter:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <link rel="icon" href="assets/imagens/cs.svg">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <link rel="stylesheet" href="assets/css/ensino.css">
+  <link rel="stylesheet" href="assets/css/esa.css">
+  <link rel="stylesheet" href="assets/css/projetos.css">
+  <link rel="stylesheet" href="assets/css/mecanizacao-solos.css">
+  <script defer src="assets/js/mecanizacao-solos.js"></script>
+  <script defer src="assets/js/inicio.js"></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#principal">Ir ao conteúdo</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/imagens/cs.svg" width="46" height="46" alt="">Cristiano Souza</a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="ensino.html" aria-current="true">Ensino</a>
+      <a href="orientacoes.html">Orientações</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="softwares.html">Softwares</a>
+      <a href="extensao.html">Extensão</a>
+      <a class="contact" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+  <section class="hero">
+    <div class="wrap block machine">
+      <div>
+        <a class="back" href="ensino.html#pos">← Ensino · Pós-graduação</a>
+        <h1>Relação Mecanização e Solos em Sistemas Agrícolas</h1>
+        <p>Duas rodas suportam a mesma carga. Se uma delas distribui a força sobre o dobro da área, como muda a pressão média sobre o solo?</p>
+        <div class="actions"><a class="btn" href="#atividade">Explorar o modelo ↓</a><a href="#programa">Programa</a><a href="#bibliografia">Bibliografia</a></div>
+      </div>
+      <figure>
+        <figcaption>Contato entre pneu e solo</figcaption>
+        <noscript>Com 30 kN sobre 0,30 m², a pressão média é 100 kPa. Ative o JavaScript para alterar os valores.</noscript>
+        <div class="controls" hidden>
+          <svg viewBox="0 0 440 206" aria-hidden="true">
+            <defs>
+              <pattern id="tread" width="36" height="120" patternUnits="userSpaceOnUse" y="-60">
+                <path d="M4 0L29 54M4 120L29 66" stroke="#215555" stroke-width="12" stroke-linecap="round"/>
+              </pattern>
+              <g id="footprint"><rect x="-85" y="-60" width="170" height="120" rx="38" fill="#9adbc5"/><rect x="-85" y="-60" width="170" height="120" rx="38" fill="url(#tread)"/></g>
+            </defs>
+            <use href="#footprint" transform="translate(110 93) scale(.707107)"/>
+            <use href="#footprint" id="patch" transform="translate(330 93) scale(.707107)"/>
+            <g text-anchor="middle" fill="white" font-size="17">
+              <text x="110" y="19">Referência</text><text x="330" y="19">Simulação</text>
+              <text x="110" y="179">30 kN · 0,30 m²</text><text x="330" y="179" id="pair"></text>
+              <text x="110" y="201">100 kPa</text><text x="330" y="201" fill="#ffd690" id="pressure"></text>
+            </g>
+          </svg>
+          <label for="load">Carga normal por roda <output id="force" for="load"></output></label>
+          <input type="range" id="load" min="10" max="60" value="30" step="1">
+          <label for="area">Área de contato <output id="surface" for="area"></output></label>
+          <input type="range" id="area" min="10" max="60" value="30" step="1">
+          <output id="comparison" for="load area"></output>
+          <button type="button" id="reset">Restaurar referência</button>
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap block course-grid syllabus" id="programa">
+    <div>
+      <p class="label">Agronomia · PGAGRO</p>
+      <h2>Objetivo</h2>
+      <p class="level">Mestrado e doutorado · 4 créditos · 60 h</p>
+      <p>Relacionar as propriedades físicas, hídricas e mecânicas do solo ao desempenho de máquinas e implementos, ao dimensionamento de sistemas mecanizados e ao manejo do solo.</p>
+    </div>
+    <div>
+      <details open>
+        <summary>Ementa</summary>
+        <p>Formação, textura e estrutura do solo. Relações entre água, massa e volume. Consistência, resistência e ruptura do solo. Tração, compactação e preparo mecanizado. Disponibilidade de água e produção agrícola.</p>
+      </details>
+      <details>
+        <summary>Conteúdo programático</summary>
+        <ol>
+          <li>Textura, estrutura, densidade e porosidade do solo.</li>
+          <li>Consistência e limites de Atterberg. Resistência à penetração e ao cisalhamento.</li>
+          <li>Ruptura bidimensional do solo e interação com as ferramentas dos implementos.</li>
+          <li>Teoria da tração, métodos empíricos e semiempíricos, compressão do solo e resistência ao rolamento.</li>
+          <li>Compactação pelo tráfego e pelas ferramentas, métodos de avaliação e controle.</li>
+          <li>Distribuição de tensões e capacidade de suporte de carga.</li>
+          <li>Água no solo, intervalo hídrico ótimo e efeitos do preparo mecanizado.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Recurso para estudar tração</summary>
+        <p>O SimTractor estima a capacidade de tração de tratores agrícolas de pneus em diferentes condições de operação.</p>
+        <a href="softwares.html#simtractor">Consultar SimTractor →</a>
+      </details>
+    </div>
+  </section>
+  <section class="books" id="atividade">
+    <div class="wrap block course-grid">
+      <div>
+        <p class="label">Exercício com dados simulados</p>
+        <h2>Da carga à pressão média</h2>
+        <p>Divida a força normal em kN pela área de contato em m² para obter a pressão média em kPa. As duas figuras mostram as áreas em vista superior, na mesma escala.</p>
+        <a class="original" href="#inicio">Voltar ao simulador ↑</a>
+      </div>
+      <div>
+        <details open>
+          <summary>01 · Dobre a área de contato</summary>
+          <p>Mantenha a carga em 30 kN e aumente a área de 0,30 para 0,60 m². Confira por que a pressão média cai de 100 para 50 kPa.</p>
+        </details>
+        <details>
+          <summary>02 · Mantenha a pressão constante</summary>
+          <p>Com 45 kN por roda, qual área resulta em 100 kPa? Compare a nova configuração com a referência e identifique as grandezas que mudaram.</p>
+        </details>
+        <details>
+          <summary>03 · Discuta os limites do modelo</summary>
+          <p>Este cálculo representa a média na superfície. Para investigar a compactação, que informações seriam necessárias sobre umidade, estrutura, tensões em profundidade e número de passadas? O desenho é esquemático e não representa a distribuição local de tensões.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block course-grid reading" id="bibliografia">
+    <div>
+      <p class="label">Leituras da disciplina</p>
+      <h2>Bibliografia</h2>
+    </div>
+    <div>
+      <details open>
+        <summary>Bibliografia básica</summary>
+        <ul>
+          <li><cite>Física do solo</cite><br>Q. de Jong van Lier. SBCS, 2019.</li>
+          <li><cite>Qualidade física do solo: métodos de estudos, sistemas de preparo e manejo do solo</cite><br>M. H. Moraes, J. S. S. Foloni e M. M. L. Müller. Funep, 2002 · 631.47 Q974</li>
+          <li><cite>Curso básico de mecânica dos solos</cite><br>C. de S. Pinto. Oficina de Textos, 2015 · 624.1513 P659c.3</li>
+          <li><cite>A água em sistemas agrícolas</cite><br>K. Reichardt. Manole, 1990 · 631.7 R348a</li>
+          <li><cite>Física e conservação do solo e água</cite><br>J. Tavares Filho. Eduel, 2013 · 631.43 T231f</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Bibliografia complementar</summary>
+        <ul>
+          <li><cite>Máquinas agrícolas</cite><br>L. A. Balastreire. Manole, 1990 · 631.3 B171m</li>
+          <li><cite>Física de suelos: principios y aplicaciones</cite><br>S. A. Gavande. Limusa-Wiley, 1982 · 631.7 G279f</li>
+          <li><cite>Off-road Vehicle Engineering Principles</cite><br>C. E. Goering, M. L. Stone, D. W. Smith e P. K. Turnquist. ASAE, 2003.</li>
+          <li><cite>Applications of Soil Physics</cite><br>D. Hillel. Academic Press, 1980 · 631.43 H651a</li>
+          <li><cite>Física do solo</cite><br>V. A. Klein. 3ª ed. Universidade de Passo Fundo, 2014.</li>
+          <li><cite>Physics of the Soil</cite><br>S. V. Nerpin. Keter Press, 1970 · 631.7 N443p</li>
+          <li><cite>Conservação de solo e água: práticas mecânicas para o controle da erosão hídrica</cite><br>F. F. Pruski. UFV, 2013 · 631.45 C755.2</li>
+          <li><cite>Dinámica y mecánica de suelos</cite><br>V. S. G. Renedo. Ediciones Agrotécnicas, 1996.</li>
+          <li><cite>Soil Physical Analysis</cite><br>R. A. Singh. Kalyani, 1980 · 631.43 S617s</li>
+          <li><cite>Engineering Principles of Agricultural Machines</cite><br>A. K. Srivastava, C. E. Goering e R. P. Rohrbach. ASAE, 1993.</li>
+          <li><cite>Mecânica dos solos na prática da engenharia</cite><br>K. Terzaghi e R. B. Peck. LTC, 1962 · 631.433 T334m</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Minha Biblioteca · UFGD</summary>
+        <ul>
+          <li><cite>Máquinas e equipamentos agrícolas</cite><br>R. C. da Silva. Saraiva, 2014. <a href="https://app.minhabiblioteca.com.br/books/9788536521633">Minha Biblioteca ↗</a></li>
+          <li><cite>Mecanização e manejo do solo</cite><br>R. C. da Silva. Saraiva, 2014. <a href="https://app.minhabiblioteca.com.br/books/9788536521640">Minha Biblioteca ↗</a></li>
+          <li><cite>Mecânica dos solos</cite><br>P. Murrieta. Grupo GEN, 2018. <a href="https://app.minhabiblioteca.com.br/books/9788595156074">Minha Biblioteca ↗</a></li>
+          <li><cite>Análise dos solos</cite><br>P. R. C. dos Santos e J. D. Daibert. Saraiva, 2014. <a href="https://app.minhabiblioteca.com.br/books/9788536518589">Minha Biblioteca ↗</a></li>
+          <li><cite>Mecânica dos solos: princípios e práticas</cite><br>G. Barnes. Grupo GEN, 2016. <a href="https://app.minhabiblioteca.com.br/books/9788595155084">Minha Biblioteca ↗</a></li>
+          <li><cite>Elementos da natureza e propriedades dos solos</cite><br>N. C. Brady e R. R. Weil. Grupo A, 2013. <a href="https://app.minhabiblioteca.com.br/books/9788565837798">Minha Biblioteca ↗</a></li>
+          <li><cite>Mecânica dos solos e suas aplicações · Fundamentos</cite><br>H. P. Caputo e A. N. Caputo. Vol. 1, 7ª ed. Grupo GEN, 2015. <a href="https://app.minhabiblioteca.com.br/books/978-85-216-3005-0">Minha Biblioteca ↗</a></li>
+          <li><cite>Mecânica dos solos e suas aplicações · Mecânica das rochas, fundações e obras de terra</cite><br>H. P. Caputo e A. N. Caputo. Vol. 2, 7ª ed. Grupo GEN, 2015. <a href="https://app.minhabiblioteca.com.br/books/978-85-216-3007-4">Minha Biblioteca ↗</a></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><div>© 2005–2026 Cristiano Márcio Alves de Souza<br>Dourados, Mato Grosso do Sul</div>
+  <a href="index.html">Início</a><a href="contato.html">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
+</div></footer>
+</body>
+</html>

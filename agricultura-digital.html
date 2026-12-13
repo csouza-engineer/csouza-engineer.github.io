@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://csouza-engineer.github.io/agricultura-digital.html">
+  <title>Agricultura Digital | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD</title>
+  <meta name="description" content="Agricultura Digital no mestrado em Engenharia Agrícola da UFGD. Compare mapas de produtividade, baixe dados simulados e consulte a bibliografia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Cristiano Márcio Alves de Souza">
+  <meta property="og:title" content="Agricultura Digital | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta property="og:description" content="Agricultura Digital no mestrado em Engenharia Agrícola da UFGD. Compare mapas de produtividade, baixe dados simulados e consulte a bibliografia.">
+  <meta property="og:url" content="https://csouza-engineer.github.io/agricultura-digital.html">
+  <meta property="og:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agricultura Digital | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta name="twitter:description" content="Agricultura Digital no mestrado em Engenharia Agrícola da UFGD. Compare mapas de produtividade, baixe dados simulados e consulte a bibliografia.">
+  <meta name="twitter:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta name="twitter:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <link rel="icon" href="assets/imagens/cs.svg">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <link rel="stylesheet" href="assets/css/ensino.css">
+  <link rel="stylesheet" href="assets/css/esa.css">
+  <link rel="stylesheet" href="assets/css/projetos.css">
+  <link rel="stylesheet" href="assets/css/agricultura-digital.css">
+  <script defer src="assets/js/agricultura-digital.js"></script>
+  <script defer src="assets/js/inicio.js"></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#principal">Ir ao conteúdo</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/imagens/cs.svg" width="46" height="46" alt="">Cristiano Souza</a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="ensino.html" aria-current="true">Ensino</a>
+      <a href="orientacoes.html">Orientações</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="softwares.html">Softwares</a>
+      <a href="extensao.html">Extensão</a>
+      <a class="contact" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+  <section class="hero">
+    <div class="wrap block machine">
+      <div>
+        <a class="back" href="ensino.html#pos">← Ensino · Pós-graduação</a>
+        <h1>Agricultura<br>Digital</h1>
+        <p>Quais áreas do talhão produziram menos nas duas safras? Compare os mapas de produtividade de soja e escolha onde investigar as causas dessa diferença.</p>
+        <div class="actions"><a class="btn" href="#estudo">Estudo de caso ↓</a><a href="#programa">Programa</a><a href="#bibliografia">Bibliografia</a></div>
+      </div>
+      <figure>
+        <figcaption>Produtividade de soja · t/ha</figcaption>
+        <p class="caption">Talhão fictício · 30 parcelas de mesma área</p>
+        <noscript>Ative o JavaScript para explorar os mapas e baixar os dados.</noscript>
+        <div id="viewer" hidden>
+          <div class="periods" role="group" aria-label="Mapa exibido">
+            <button type="button">Safra 1</button><button type="button">Safra 2</button><button type="button">Diferença</button>
+          </div>
+          <div id="field" role="group" aria-label="Selecione uma parcela"></div>
+          <div id="legend"><span class="low"></span><span class="mid"></span><span class="high"></span></div>
+          <output id="summary"></output>
+          <p class="caption">Selecione uma parcela para comparar as duas safras.</p>
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section id="programa" class="wrap block course-grid syllabus">
+    <div>
+      <p class="label">Engenharia Agrícola · PGEA</p>
+      <h2>Objetivo</h2>
+      <p class="level">Mestrado · Oferecida no primeiro semestre · 60 h · Código 0100000609</p>
+      <p>Entender como máquinas, sensores e sistemas de informação se conectam e como os dados de campo orientam decisões agrícolas.</p>
+    </div>
+    <div>
+      <details open>
+        <summary>Ementa</summary>
+        <p>Agricultura tradicional, de precisão e digital. Posicionamento por satélite, variabilidade espacial e temporal, amostragem e interpretação de mapas. Máquinas conectadas, internet das coisas, computação em nuvem, grandes volumes de dados e aprendizagem de máquina.</p>
+      </details>
+      <details>
+        <summary>Conteúdo programático</summary>
+        <ol>
+          <li>Transformações tecnológicas na agricultura e a nova revolução verde.</li>
+          <li>Sistemas globais de navegação por satélite (GNSS) no campo.</li>
+          <li>Variabilidade no espaço e no tempo e delimitação de zonas de manejo.</li>
+          <li>Amostragem e interpretação de mapas.</li>
+          <li>Máquinas agrícolas na agricultura digital.</li>
+          <li>Internet das coisas aplicada à agricultura.</li>
+          <li>Transmissão de dados, computação em nuvem e Big Data.</li>
+          <li>Aprendizagem de máquina.</li>
+          <li>Plataformas, consoles e softwares.</li>
+          <li>Estudo de caso aplicado ao agronegócio brasileiro.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Aulas e materiais da turma</summary>
+        <p>A disciplina combina aulas expositivas, atividades em computador e apresentação de um estudo de caso. Consulte os materiais de apoio na sala da disciplina no Moodle da UFGD.</p>
+        <a href="https://portal.faead.ufgd.edu.br/tutoriais/">Orientações para acesso ao Moodle ↗</a>
+      </details>
+    </div>
+  </section>
+  <section class="books" id="estudo">
+    <div class="wrap block course-grid">
+      <div>
+        <p class="label">Exercício com dados simulados</p>
+        <h2>Onde amostrar?</h2>
+        <p>Cada célula representa a produtividade média de uma parcela em toneladas por hectare. As duas safras usam a mesma escala de cores. A diferença corresponde ao valor da segunda safra menos o da primeira.</p>
+        <a class="original" id="csv" download="soja-simulada.csv" hidden>Baixar dados simulados (CSV) ↓</a><br>
+        <a class="original" href="#inicio">Voltar aos mapas ↑</a>
+      </div>
+      <div>
+        <details open>
+          <summary>01 · Localize padrões persistentes</summary>
+          <p>Use 3,0 t/ha como limite para este exercício. Identifique as parcelas abaixo desse valor nas duas safras. Elas formam uma região contínua?</p>
+        </details>
+        <details>
+          <summary>02 · Compare as variações</summary>
+          <p>No mapa de diferença, localize o maior ganho e a maior queda. Verifique na planilha se a parcela com maior ganho também atingiu a maior produtividade na segunda safra.</p>
+        </details>
+        <details>
+          <summary>03 · Planeje a coleta</summary>
+          <p>Escolha três parcelas para visitar. Inclua uma com rendimento baixo persistente, uma com queda recente e uma com rendimento alto e estável. Que dados de solo, relevo ou operação permitiriam testar suas hipóteses?</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block course-grid reading" id="bibliografia">
+    <div>
+      <p class="label">Leituras da disciplina</p>
+      <h2>Bibliografia</h2>
+      <p>O plano também prevê a leitura de artigos de periódicos especializados. Os livros digitais da Minha Biblioteca podem exigir acesso institucional.</p>
+    </div>
+    <div>
+      <details open>
+        <summary>Bibliografia básica</summary>
+        <ul>
+          <li><cite>Data mining</cite><br>D. C. B. Mariano, L. T. Marques e M. S. Silva. Grupo A, 2021. <a href="https://app.minhabiblioteca.com.br/books/9786556900292" aria-label="Minha Biblioteca · Data mining · 2021">Minha Biblioteca ↗</a></li>
+          <li><cite>Inteligência artificial</cite><br>B. Coppin. Grupo GEN, 2010. <a href="https://app.minhabiblioteca.com.br/books/978-85-216-2936-8" aria-label="Minha Biblioteca · Inteligência artificial · 2010">Minha Biblioteca ↗</a></li>
+          <li><cite>Economia e organização da agricultura brasileira</cite><br>F. Chaddad. Grupo GEN, 2017. <a href="https://app.minhabiblioteca.com.br/books/9788595152496" aria-label="Minha Biblioteca · Economia e organização da agricultura brasileira · 2017">Minha Biblioteca ↗</a></li>
+          <li><cite>Data mining</cite><br>R. Goldschmidt et al. Grupo GEN, 2015. <a href="https://app.minhabiblioteca.com.br/books/9788595156395" aria-label="Minha Biblioteca · Data mining · 2015">Minha Biblioteca ↗</a></li>
+          <li><cite>Introdução a Big Data e Internet das Coisas (IoT)</cite><br>I. S. Morais et al. Grupo A, 2018. <a href="https://app.minhabiblioteca.com.br/books/9788595027640" aria-label="Minha Biblioteca · Introdução a Big Data e Internet das Coisas (IoT) · 2018">Minha Biblioteca ↗</a></li>
+          <li><cite>Internet das Coisas: uma introdução com o Photon</cite><br>S. Monk. Grupo A, 2018. <a href="https://app.minhabiblioteca.com.br/books/9788582604793" aria-label="Minha Biblioteca · Internet das Coisas: uma introdução com o Photon · 2018">Minha Biblioteca ↗</a></li>
+          <li><cite>Apostila de geoestatística básica</cite><br>J. R. Sturaro.</li>
+          <li><cite>Apostila de geoestatística</cite><br>C. R. L. Zimback.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Bibliografia complementar</summary>
+        <ul>
+          <li><cite>Geoestatística básica e aplicada</cite><br>E. C. Guimarães. UFU, 2004.</li>
+          <li><cite>An introduction to applied geostatistics</cite><br>E. H. Isaaks e R. M. Srivastava. Oxford University Press, 1989.</li>
+          <li><cite>Agricultura digital</cite><br>D. M. de Queiroz, D. S. M. Valente, F. de A. C. Pinto e A. Borém. UFV, 2020.</li>
+          <li><cite>Geoestatística: conceitos e aplicações</cite><br>J. K. Yamamoto e P. M. B. Landim. Oficina de Textos, 2013.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><div>© 2005–2026 Cristiano Márcio Alves de Souza<br>Dourados, Mato Grosso do Sul</div>
+  <a href="index.html">Início</a><a href="contato.html">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
+</div></footer>
+</body>
+</html>

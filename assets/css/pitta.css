@@ -1,0 +1,19 @@
+.machine{grid-template-columns:60% 36%;gap:4%}
+.machine h1{font-size:clamp(38px,4vw,60px);line-height:1.08;text-wrap:balance}
+.machine .manual{display:grid;justify-items:center;gap:18px;text-align:center;font-size:16px;font-weight:600;color:#b1eadb}
+.manual img{width:min(75%,260px);aspect-ratio:1191/1653;object-fit:cover;object-position:right;box-shadow:0 14px 32px #041e2f80}
+.practice{background:white;border:1px solid var(--line);padding:clamp(16px,3vw,34px);border-radius:14px;min-width:0}
+.practice fieldset{border:none;padding:0;margin:0 0 8px}
+.practice legend,.practice output{font-weight:600}
+.practice label{display:inline-block;padding:6px 12px 6px 0;cursor:pointer}
+.practice input{width:18px;height:18px;accent-color:var(--green);vertical-align:middle}
+.practice input:focus-visible{outline:3px solid #dd8d24;outline-offset:3px}
+.practice code{display:block;margin:14px 0;padding:15px;border-radius:6px;background:#09283e;color:#c9f6e8;font-size:15px;overflow-wrap:anywhere}
+.practice ul{padding-left:20px;margin:10px 0 0}
+.practice li+li{margin-top:8px}
+#bases>p:not(.label){max-width:780px}
+@media(max-width:850px){
+  .machine{grid-template-columns:1fr;gap:36px}
+  .machine h1{font-size:clamp(31px,8vw,48px)}
+  .manual img{width:180px}
+}

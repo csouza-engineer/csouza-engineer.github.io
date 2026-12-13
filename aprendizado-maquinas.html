@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://csouza-engineer.github.io/aprendizado-maquinas.html">
+  <title>Aprendizado de Máquinas na Agricultura | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD</title>
+  <meta name="description" content="Tópicos Especiais III no mestrado em Engenharia Agrícola da UFGD. Treine uma rede neural com dados simulados de mecanização agrícola.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Cristiano Márcio Alves de Souza">
+  <meta property="og:title" content="Aprendizado de Máquinas na Agricultura | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta property="og:description" content="Tópicos Especiais III no mestrado em Engenharia Agrícola da UFGD. Treine uma rede neural com dados simulados de mecanização agrícola.">
+  <meta property="og:url" content="https://csouza-engineer.github.io/aprendizado-maquinas.html">
+  <meta property="og:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aprendizado de Máquinas na Agricultura | Cristiano Márcio Alves de Souza | Engenharia Agrícola · UFGD">
+  <meta name="twitter:description" content="Tópicos Especiais III no mestrado em Engenharia Agrícola da UFGD. Treine uma rede neural com dados simulados de mecanização agrícola.">
+  <meta name="twitter:image" content="https://csouza-engineer.github.io/assets/imagens/cristiano-souza.png">
+  <meta name="twitter:image:alt" content="Professor Cristiano Márcio Alves de Souza | Engenharia Agrícola, UFGD">
+  <link rel="icon" href="assets/imagens/cs.svg">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <link rel="stylesheet" href="assets/css/ensino.css">
+  <link rel="stylesheet" href="assets/css/esa.css">
+  <link rel="stylesheet" href="assets/css/projetos.css">
+  <link rel="stylesheet" href="assets/css/aprendizado-maquinas.css">
+  <script defer src="assets/js/aprendizado-maquinas.js"></script>
+  <script defer src="assets/js/inicio.js"></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#principal">Ir ao conteúdo</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/imagens/cs.svg" width="46" height="46" alt="">Cristiano Souza</a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="ensino.html" aria-current="true">Ensino</a>
+      <a href="orientacoes.html">Orientações</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="softwares.html">Softwares</a>
+      <a href="extensao.html">Extensão</a>
+      <a class="contact" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+  <section class="hero">
+    <div class="wrap block machine">
+      <div>
+        <a class="back" href="ensino.html#pos">← Ensino · Pós-graduação</a>
+        <p class="label">Tópicos Especiais III</p>
+        <h1>Aprendizado de Máquinas na Agricultura</h1>
+        <p>Quantos hectares uma máquina cobre por hora? Treine uma rede neural com dados simulados e veja como a largura de trabalho e a velocidade afetam a estimativa.</p>
+        <div class="actions"><a class="btn" href="#pratica">Explorar o modelo ↓</a><a href="#programa">Programa</a><a href="#bibliografia">Bibliografia</a></div>
+      </div>
+      <figure>
+        <figcaption>Rede neural · capacidade de campo</figcaption>
+        <noscript>Ative o JavaScript para treinar a rede no navegador.</noscript>
+        <div class="controls" hidden>
+          <svg viewBox="0 0 420 172" role="img" aria-label="Duas entradas, quatro neurônios na camada oculta e uma saída.">
+            <g id="edges" stroke="#ade5da" stroke-width="2"></g>
+            <g fill="#ffcc7e"><circle cx="112" cy="50" r="10"/><circle cx="112" cy="122" r="10"/><circle cx="305" cy="86" r="11"/></g>
+            <g fill="#e5f5f1" font-size="15"><text x="0" y="55">Largura</text><text x="0" y="127">Velocidade</text><text x="330" y="91">ha/h</text></g>
+            <g id="hidden-layer" stroke="#a8e8d7" stroke-width="2"></g>
+          </svg>
+          <label for="width">Largura de trabalho <output id="w" for="width"></output></label>
+          <input id="width" type="range" min="2" max="10" step="0.5" value="5.5">
+          <label for="speed">Velocidade <output id="v" for="speed"></output></label>
+          <input id="speed" type="range" min="4" max="12" step="0.5" value="7.5">
+          <div class="metrics" aria-live="polite">
+            <div>Previsão da rede <output id="prediction"></output></div>
+            <div>Referência <output id="target"></output></div>
+            <div>Erro médio absoluto no teste <output id="mae"></output></div>
+            <div>Épocas de treino <output id="epochs"></output></div>
+          </div>
+          <div class="buttons"><button type="button" id="train">Treinar 100 épocas</button><button type="button" id="reset">Reiniciar</button></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap block course-grid syllabus" id="programa">
+    <div>
+      <p class="label">Engenharia Agrícola · PGEA</p>
+      <h2>Objetivo</h2>
+      <p class="level">Mestrado · Primeiro semestre · 60 h<br>Código 0100000551</p>
+      <p>Desenvolver modelos de aprendizado de máquinas para sistemas agrícolas e avaliar o desempenho dos algoritmos diante de novos dados.</p>
+    </div>
+    <div>
+      <details open>
+        <summary>Ementa</summary>
+        <p>Programação em Python, preparação de dados, regressão e classificação. Otimização de hiperparâmetros, seleção de variáveis e aprendizado profundo com redes neurais convencionais e convolucionais.</p>
+      </details>
+      <details>
+        <summary>01 · Python e preparação dos dados</summary>
+        <p>Tipos de dados, estruturas de controle e repetição, funções e classes. Pré-processamento, visualização e análise com NumPy, pandas, Matplotlib e scikit-learn.</p>
+      </details>
+      <details>
+        <summary>02 · Regressão e classificação</summary>
+        <p>Compare algoritmos de regressão e classificação, avalie métricas de desempenho e ajuste hiperparâmetros. Explore métodos supervisionados e não supervisionados.</p>
+      </details>
+      <details>
+        <summary>03 · Redes neurais e análise multivariada</summary>
+        <p>Redes neurais convencionais e convolucionais. Seleção de variáveis, análise de componentes principais (PCA) e análise discriminante linear (LDA) em problemas de Engenharia Agrícola.</p>
+      </details>
+    </div>
+  </section>
+  <section class="books" id="pratica">
+    <div class="wrap block course-grid">
+      <div>
+        <p class="label">Exercício de regressão</p>
+        <h2>Como a rede aprende?</h2>
+        <p>Os dados são fictícios. Para gerar a referência em ha/h, multiplicamos a largura em metros pela velocidade em km/h e pela eficiência de campo de 85%, dividindo o resultado por 10.</p>
+        <a class="original" href="#inicio">Voltar ao simulador ↑</a>
+      </div>
+      <div>
+        <details open>
+          <summary>01 · Observe a previsão inicial</summary>
+          <p>Com 5,5 m e 7,5 km/h, a referência é 3,51 ha/h. Compare esse valor com a saída da rede antes de ajustar os pesos. Os círculos centrais ficam mais claros à medida que aumenta a ativação dos neurônios.</p>
+        </details>
+        <details>
+          <summary>02 · Treine a rede</summary>
+          <p>Cada época usa 81 combinações de larguras e velocidades inteiras. A rede ajusta os pesos por retropropagação e descida do gradiente para reduzir o erro quadrático médio. Compare os resultados após 100 e 500 épocas.</p>
+        </details>
+        <details>
+          <summary>03 · Teste novas combinações</summary>
+          <p>O erro médio absoluto usa 64 pares de valores intermediários que ficam fora do treino. Ao mover os controles, muda a previsão individual. Por que o erro do conjunto de teste permanece igual?</p>
+          <p class="plan">O exercício mostra como aproximar uma fórmula conhecida. Para avaliar a capacidade de campo em condições reais, seriam necessárias observações independentes de campo.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block course-grid reading" id="bibliografia">
+    <div><p class="label">Leituras da disciplina</p><h2>Bibliografia</h2></div>
+    <div>
+      <details open>
+        <summary>Bibliografia básica</summary>
+        <ul>
+          <li><cite>Introdução à pesquisa operacional</cite><br>E. L. Andrade. 3ª ed. LTC, 2009.</li>
+          <li><cite>Machine Learning in Python: Essential Techniques for Predictive Analysis</cite><br>M. Bowles. Wiley, 2015.</li>
+          <li><cite>Otimização combinatória e programação linear: modelos e algoritmos</cite><br>M. C. Goldbarg e H. P. L. Luna. 2ª ed. Campus, 2005.</li>
+          <li><cite>Python Code for Artificial Intelligence: Foundations of Computational Agents</cite><br>A. K. Mackworth e D. L. Poole, 2019.</li>
+          <li><cite>Estatística aplicada à engenharia</cite><br>D. C. Montgomery, G. C. Runger e N. F. Hubele. 2ª ed. LTC, 2001.</li>
+          <li><cite>Learning Python</cite><br>F. Romano. Packt, 2015.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Bibliografia complementar</summary>
+        <ul>
+          <li><cite>Introdução à programação linear</cite><br>P. F. Bregalda, A. A. F. Oliveira e C. T. Bornstein. Campus, 1988.</li>
+          <li><cite>Pattern Classification</cite><br>R. O. Duda, P. E. Hart e D. G. Stork. 2ª ed. Wiley, 2000.</li>
+          <li><cite>Data Science from Scratch</cite><br>J. Grus. O’Reilly Media, 2015.</li>
+          <li><cite>Big Data: Principles and Paradigms</cite><br>R. Buyya, R. N. Calheiros e A. V. Dastjerdi. Elsevier, 2016.</li>
+          <li><cite>Análise multivariada de dados</cite><br>J. F. Hair et al. 6ª ed. Bookman, 2009.</li>
+          <li><cite>An Introduction to Statistical Learning with Applications in R</cite><br>G. James, D. Witten, T. Hastie e R. Tibshirani. Springer, 2013.</li>
+          <li><cite>Numerical Optimization</cite><br>J. Nocedal e S. J. Wright. 2ª ed. Springer, 2006.</li>
+          <li><cite>Operations Research: Applications and Algorithms</cite><br>W. L. Winston. 4ª ed. Thomson Brooks/Cole, 2004.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><div>© 2005–2026 Cristiano Márcio Alves de Souza<br>Dourados, Mato Grosso do Sul</div>
+  <a href="index.html">Início</a><a href="contato.html">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
+</div></footer>
+</body>
+</html>

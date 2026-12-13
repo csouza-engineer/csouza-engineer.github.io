@@ -1,0 +1,10 @@
+.machine .controls svg{max-height:205px;margin:4px 0}
+.machine .controls .result{border-top:1px solid #ffffff42;padding:12px 0;flex-wrap:wrap}
+.result output{display:block;font-size:19px}
+.machine .controls .note{font-size:14px;color:#ceedeb;max-width:none;margin-top:10px}
+#play{width:100%}
+#play:hover{background:#b1eadb;color:var(--ink)}
+#exercicio{scroll-margin-top:20px}
+@media(max-width:850px){
+  .machine figure{width:100%;max-width:510px;justify-self:center}
+}

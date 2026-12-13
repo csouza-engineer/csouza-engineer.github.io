@@ -1,0 +1,22 @@
+.machine figure{min-width:0}
+.machine .caption:not(.label){font-size:14px;color:#c5dedb;margin-top:6px}
+.periods,#legend{display:flex;gap:6px;margin:16px 0}
+.periods button{flex:1;background:transparent;color:white;border:1px solid #719793;padding:8px 2px;font-size:14px}
+.periods button[aria-pressed=true]{color:#09283b;background:#b1eadb}
+#field{display:grid;grid-template-columns:16px repeat(6,minmax(0,1fr));gap:4px;align-items:center;text-align:center;font-size:14px}
+.low{--tone:#ffc078}
+.mid{--tone:#d7e7bb}
+.high{--tone:#64cebc}
+#field button{color:#062738;background:var(--tone);height:clamp(36px,3vw,46px);border:0;border-radius:4px;padding:0;font-size:15px}
+#field button:hover,#field button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #062738,0 0 0 2px white}
+#field button:focus-visible{outline:3px solid white;outline-offset:1px}
+#legend{font-size:14px;justify-content:space-evenly}
+#legend span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;background:var(--tone)}
+#summary{display:block;padding-top:12px;border-top:1px solid #ffffff45;font-size:16px;font-weight:600}
+#csv[hidden]{display:none}
+@media(max-width:850px){.machine figure{width:100%;max-width:520px;justify-self:center}}
+@media(max-width:440px){
+  .machine figure{padding:12px}
+  #field button,.periods button,#legend{font-size:13px}
+  #summary{font-size:14px}
+}

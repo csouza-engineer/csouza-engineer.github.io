@@ -1,0 +1,9 @@
+.machine h1{font-size:clamp(36px,4.2vw,62px);text-wrap:balance;line-height:1.1}
+.machine .controls label{flex-wrap:wrap}
+#comparison{display:block;white-space:normal;border-top:1px solid #ffffff42;padding:12px 0}
+#reset{width:100%}
+#reset:hover{background:#b1eadb;color:var(--ink)}
+@media(max-width:850px){
+  .machine figure{width:100%;max-width:520px;justify-self:center}
+  .machine h1{font-size:clamp(31px,8vw,48px)}
+}

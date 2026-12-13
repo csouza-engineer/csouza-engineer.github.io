@@ -1,0 +1,12 @@
+.lab{background-image:linear-gradient(90deg,#052538e6,#052538bd 40%,transparent 75%),url(../imagens/extensao-oficina.jpg)}
+.training summary{grid-template-columns:1fr auto}
+.training details{color:var(--ink)}
+.training details p:not(.label){margin-top:0}
+.training small{display:block;margin-bottom:22px}
+.events{list-style:none;padding:0;margin:0}
+.events li{padding:15px 0;border-bottom:1px solid var(--line)}
+.events li:first-child{padding-top:0}
+@media(max-width:900px){
+  .lab{background:#052538}
+  .lab:after{background-image:linear-gradient(#052538,transparent 24%),url(../imagens/extensao-oficina.jpg)}
+}

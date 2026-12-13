@@ -1,0 +1,9 @@
+.machine .controls svg{max-height:250px;margin:6px 0 12px}
+.machine .results{display:grid;gap:6px;border-top:1px solid #ffffff40;padding:14px 0}
+.machine .results div,.machine .controls label{flex-wrap:wrap;gap:3px 12px}
+.machine .results output{color:white}
+#reset-seat{width:100%}
+#reset-seat:hover{background:#b1eadb;color:var(--ink)}
+@media(max-width:850px){
+  .machine figure{width:100%;max-width:510px;justify-self:center}
+}

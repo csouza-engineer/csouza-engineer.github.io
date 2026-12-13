@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Página não encontrada | Cristiano Márcio Alves de Souza</title>
+  <base href="/">
+  <script>
+    if (location.protocol === 'file:') document.querySelector('base').remove();
+  </script>
+  <link rel="icon" href="assets/imagens/cs.svg">
+  <link rel="stylesheet" href="assets/css/inicio.css">
+  <style>
+    body{min-height:100vh;display:flex;flex-direction:column}
+    main.hero{flex:1;display:flex}
+    main .wrap{position:relative;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:9%}
+    h1{font-size:clamp(42px,5.5vw,76px)}
+    .destinos{display:block;background:#ffffffed;border:1px solid var(--line);border-radius:16px;padding:12px 28px}
+    .destinos a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 0;color:var(--green);font-weight:600}
+    .destinos a+a{border-top:1px solid var(--line)}
+    .destinos a:hover{text-decoration:underline}
+    .destinos span{font-size:22px}
+    @media(max-width:800px){main .wrap{grid-template-columns:1fr;gap:32px}.destinos{padding:4px 18px}.destinos a{padding:12px 0}}
+  </style>
+  <script defer src="assets/js/inicio.js"></script>
+</head>
+<body>
+<a class="skip" href="404.html#principal" onclick="document.getElementById('principal').focus();return false">Ir ao conteúdo</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/imagens/cs.svg" width="46" height="46" alt="">Cristiano Souza</a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a href="ensino.html">Ensino</a>
+      <a href="orientacoes.html">Orientações</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="softwares.html">Softwares</a>
+      <a href="extensao.html">Extensão</a>
+      <a class="contact" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main class="hero" id="principal" tabindex="-1">
+  <svg class="terrain" aria-hidden="true" viewBox="0 0 950 640" preserveAspectRatio="none"></svg>
+  <div class="wrap block">
+    <div>
+      <p class="label">Erro 404</p>
+      <h1>Página não <em>encontrada</em></h1>
+      <p class="bio">O endereço pode ter mudado. Se você procura uma apostila ou um exercício de uma turma anterior, consulte o acervo de disciplinas.</p>
+      <div class="actions"><a class="btn" href="index.html">Voltar ao início <span>→</span></a></div>
+    </div>
+    <nav class="destinos" aria-label="Atalhos para o conteúdo">
+      <a href="ensino.html">Disciplinas atuais <span>→</span></a>
+      <a href="ensino.html#acervo">Acervo de disciplinas <span>→</span></a>
+      <a href="softwares.html">Softwares e downloads <span>→</span></a>
+      <a href="publicacoes.html">Livros e artigos <span>→</span></a>
+    </nav>
+  </div>
+</main>
+<footer><div class="wrap bar"><div>Cristiano Márcio Alves de Souza<br>Engenharia Agrícola · FCA/UFGD</div>
+  <a href="contato.html">Informar um link quebrado →</a>
+</div></footer>
+</body>
+</html>

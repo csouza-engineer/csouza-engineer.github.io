@@ -1,0 +1,19 @@
+.syllabus{overflow-wrap:anywhere}
+.syllabus>*{min-width:0}
+#quadratic{background:var(--light);border-radius:12px;padding:20px;margin-bottom:18px}
+#quadratic label{display:flex;justify-content:space-between;font-weight:600}
+#quadratic input,#quadratic svg{display:block;width:100%;margin:12px 0;accent-color:var(--green)}
+#quadratic input{height:28px}
+#quadratic p{font-size:14px}
+#allocation{display:block;margin-top:12px;color:var(--green);font-weight:600}
+.machine figure{min-width:0}
+.machine svg{max-height:280px;margin:6px 0}
+.machine .controls label{flex-wrap:wrap}
+.machine .controls .key{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:4px 14px;font-size:14px;margin-bottom:14px}
+.key span:before{content:"";display:inline-block;width:11px;height:11px;background:var(--tone);margin-right:6px}
+.machine .controls .answer{display:block;border-top:1px solid #ffffff42;padding-top:12px}
+#total,#answer{display:block;white-space:normal}
+#answer{color:white;font-weight:400}
+#restart{margin-top:12px;width:100%}
+#restart:hover{background:#b1eadb;color:var(--ink)}
+@media(max-width:850px){.machine figure{width:100%;max-width:520px;justify-self:center}}

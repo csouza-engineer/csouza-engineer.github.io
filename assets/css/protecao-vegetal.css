@@ -1,0 +1,12 @@
+.machine h1{font-size:clamp(36px,3.8vw,56px);text-wrap:balance;line-height:1.1}
+.machine .note:not(.label){font-size:14px;color:#ceeae6;margin:8px 0 14px}
+.machine svg{max-height:245px}
+#bars text,#values text{fill:white;text-anchor:middle;font-size:18px;font-weight:600;stroke:#092c40;stroke-width:3px;paint-order:stroke}
+.machine .stats{display:grid;border-top:1px solid #ffffff40;padding:12px 0}
+.machine .stats div,.machine .controls label{flex-wrap:wrap}
+#invert{width:100%}
+#invert:hover{background:#b1eadb;color:var(--ink)}
+@media(max-width:850px){
+  .machine figure{width:100%;max-width:520px;justify-self:center}
+  .machine h1{font-size:clamp(31px,8vw,48px)}
+}

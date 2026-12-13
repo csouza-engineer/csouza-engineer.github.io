@@ -1,0 +1,8 @@
+.machine .label{margin-top:24px}
+.machine h1{text-wrap:balance}
+.machine svg{max-height:172px}
+.machine .metrics{display:grid;border-top:1px solid #ffffff40;padding:12px 0}
+.machine .metrics div,.machine .buttons{flex-wrap:wrap}
+.machine .buttons button{flex:auto}
+.machine .buttons button:hover{background:#b1eadb;color:var(--ink)}
+@media(max-width:850px){.machine figure{max-width:540px;width:100%;justify-self:center}}

@@ -1,0 +1,53 @@
+.lab{
+  background:#052538 linear-gradient(90deg,#052538b3,#052538b0 39%,transparent 68%) center/cover no-repeat;
+  background-image:linear-gradient(90deg,#052538b3,#052538b0 39%,transparent 68%),url(../imagens/pesquisa-colheita.jpg);
+  background-position:center,65% 43%;
+}
+.lab .block{padding-block:clamp(44px,5vw,100px)}
+.lab .wrap{width:88%;max-width:1500px}
+.lab h1{font-size:clamp(44px,5.6vw,78px)}
+.lab em{color:#a3e2cc}
+.lab p:not(.label){font-size:18px;max-width:535px}
+.lab .btn{margin:0}
+.lab .actions{gap:25px;font-size:16px;font-weight:600}
+.lab .actions a:not(.btn):hover,.more:hover,.split a:hover{text-decoration:underline;text-underline-offset:5px}
+.split,.pair{display:grid;grid-template-columns:38% 55%;gap:7%}
+.split h2{font-size:clamp(34px,3.2vw,47px)}
+.split p:not(.label),article p,.archive p{margin:16px 0;color:#425865}
+.more,.split a{font-size:16px;font-weight:600;color:var(--green)}
+.more{display:inline-block;margin-top:26px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:17px;padding:20px 0;cursor:pointer;list-style:none;font-size:19px;font-weight:600;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:26px/1 Arial;color:var(--green)}
+details[open] summary:after{content:"−"}
+summary:hover,details[open] summary{color:var(--green)}
+.lines details p{padding-left:35px;margin:0 0 12px}
+.lines details p:last-child{margin-bottom:24px}
+.pair{grid-template-columns:1fr 1fr;gap:24px}
+article{background:white;border-top:3px solid var(--green);border-radius:0 0 12px 12px;padding:30px}
+article p{margin-bottom:0}
+.archive summary{grid-template-columns:30% 1fr auto}
+.archive p{margin:0 0 24px;padding-left:calc(30% + 17px);max-width:100%}
+@media(max-width:900px){
+  .split,.pair{grid-template-columns:1fr;gap:28px}
+  .lab{background:#052538}
+  .lab:after{
+    content:"";display:block;height:clamp(210px,45vw,340px);
+    background:linear-gradient(#052538,transparent 24%),url(../imagens/pesquisa-colheita.jpg) right center/cover no-repeat;
+  }
+  .lab .block{padding-bottom:10px}
+}
+@media(max-width:640px){
+  .lab h1{font-size:clamp(32px,9.3vw,50px)}
+  .lab .actions{gap:18px}
+  .lab .btn{justify-content:center;width:100%}
+  .lab p:not(.label){font-size:16px}
+  summary{font-size:17px;gap:10px}
+  .archive summary{grid-template-columns:1fr auto}
+  .archive small{grid-column:1/-1}
+  .archive p,.lines details p{padding:0}
+  article{padding:22px}
+  article h3{font-size:27px}
+}
