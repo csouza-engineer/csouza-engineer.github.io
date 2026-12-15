@@ -13,7 +13,8 @@ function filterPrograms() {
   let count = 0;
   for (const card of cards) {
     const description = normalize(card.querySelector('div').textContent + ' ' +
-      (card.closest('#recentes') ? 'Lapromaq recentes' : 'acervo histórico'));
+      (card.closest('#recentes') ? 'recentes' : 'acervo histórico') +
+      (card.querySelector('a[href*="/lapromaq/"]') ? ' Lapromaq' : ''));
     card.hidden = (area.value && category(card) !== area.value) ||
       !terms.every(term => description.includes(term));
     if (!card.hidden) count++;
